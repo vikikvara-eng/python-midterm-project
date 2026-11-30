@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Mika",
+        "roll_number": 1,
+        "grade": 90
+    },
+    {
+        "name": "Tom",
+        "roll_number": 2,
+        "grade": 75
+    },
+    {
+        "name": "Alice",
+        "roll_number": 3,
+        "grade": 85
+    },
+    {
+        "name": "giorgi",
+        "roll_number": 16,
+        "grade": 70.0
+    }
+]
